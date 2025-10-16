@@ -1,0 +1,9 @@
+[run]
+source = xknx
+relative_files = True
+
+omit =
+
+
+[report]
+precision = 2
